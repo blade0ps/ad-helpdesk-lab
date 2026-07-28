@@ -36,10 +36,10 @@ Built on VMware Workstation, DC01 running 4GB RAM / 60GB disk, Windows Server 20
 
 9. ![CORP Administrator login](<images/CORP Administrator Login.png>)
 
-- Install and log in successfull. Server manager dashboard displays new AD DS server. PowerShell confirms login as corp/administrator. 
+- The domain controller promotion completed successfully. After the server rebooted, I logged back in as CORP\Administrator, confirming the domain account replaced the local Administrator. Server Manager now shows the AD DS role active, and running whoami in PowerShell returned corp\administrator, which confirms the login is now domain-scoped, not local.
 
 10. ![Active Directory Users and Computers](<images/corp.lablocal tree.png>)
 
-- Corp.lab local tree displayed in Active Directory users and computers tool.
+- Opened Active Directory Users and Computers and confirmed the corp.lablocal domain tree was visible with the default containers (Builtin, Computers, Domain Controllers, Users). This confirms the domain is live and ready for OU creation and user management.
 
 Will document: Windows Server 2022 eval installation, static IP configuration, hostname, AD DS role installation, promotion to domain controller for corp.lablocal, DNS verification, and DHCP scope configuration. With screenshots.
