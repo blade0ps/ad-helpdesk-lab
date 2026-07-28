@@ -8,6 +8,7 @@ Build in progress. Nothing below is claimed as complete until it is built, teste
 
 ## Lab architecture
 
+```text
 Host machine: VMware Workstation (hypervisor)
 └── Internal lab network: 10.0.10.0/24
     ├── DC01: Windows Server 2022 Standard Evaluation
@@ -16,7 +17,8 @@ Host machine: VMware Workstation (hypervisor)
     │     Static IP: 10.0.10.10
     │     Domain: corp.lablocal (fictional)
     └── CLIENT01: Windows 11 Enterprise (eval)
-          DHCP client, domain joined
+            DHCP client, domain joined
+```
 
 A network diagram will be added to `docs/images/` during the build.
 
