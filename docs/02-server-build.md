@@ -10,7 +10,7 @@ Validation: Reached the Windows desktop and Server Manager opened successfully a
 
 ## Step 2: Rename the server
 
-Renamed the computer to DC01 before configuring server roles. This keeps the hostname correct before Active Directory Domain Services is installed.
+Renamed the server to DC01 before configuring server roles. This keeps the hostname correct before Active Directory Domain Services is installed.
 
 ![System properties](<images/Computer Name Change DC01.png>)
 
