@@ -95,3 +95,14 @@ On DC01, opened Active Directory Users and Computers, navigated to the Computers
 ![DC01 Confirmation](<images/Verify from DC01.png>)
 
 Validation: CLIENT01 appears in the domain's computer list, confirming the join was registered correctly on the server side.
+
+## Step 11: Post-build enablement (added later)
+
+After the join, the client was extended so it could actually be managed and worked as a help desk target. These changes came later, when the lab was built out for the tickets, and are noted here so this document matches the machine as it stands now:
+
+- VMware Tools was installed. It was not present from the original build, which is why guest-level management (running commands and copying files into the VM from the host) did not work at first. Installing it restored that channel.
+- WinRM was enabled for remote management. The interesting part is how: at the time the client had no WinRM, no working DCOM, and no usable console input, so the first WinRM configuration was bootstrapped over the SMB admin share by copying in a script and creating a one-shot service to run it. Once WinRM was up, everything else was done remotely through it (and through DC01 as a jump host for the client).
+- The Windows Firewall on the client was opened for the lab through the Default Domain Policy, which sets the firewall off for all profiles and sets the WinRM service to automatic, so the host and DC01 could reach the client's management ports.
+- Remote Desktop was enabled for remote assistance (fDenyTSConnections=0, TermService set to automatic and restarted so it would listen, and the support account added to the local Remote Desktop Users group). That workflow is worked as a real ticket in TICKET-009.
+
+Validation: from the host the client is reachable over WinRM (through DC01 as a jump host) and over the SMB admin shares, RDP connects to the desktop, and the VMware Tools guest channel works. These are the channels the ten tickets were worked through.

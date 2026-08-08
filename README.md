@@ -8,9 +8,9 @@ A two-VM Windows domain homelab built and documented to demonstrate the core dai
 |---|---|
 | DC01 server build and domain promotion | Complete |
 | CLIENT01 build and domain join | Complete |
-| AD structure (OUs, users, groups, GPOs) | Not started |
-| Simulated help desk tickets (10 total) | Not started |
-| PowerShell scripts | Not started |
+| AD structure (OUs, users, groups, GPOs) | Complete |
+| Simulated help desk tickets (10 total) | Complete (10 of 10) |
+| PowerShell scripts | Complete |
 | Network diagram | Complete |
 
 ## Lab Architecture
@@ -37,7 +37,7 @@ Host Machine: VMware Workstation (hypervisor)
           Hostname  : CLIENT01
 ```
 
-A network diagram will be added to `docs/images/` when the AD structure phase begins.
+Network diagram: `docs/images/Network Design and DHCP Topology.png` (Visio source in `docs/diagrams/`).
 
 **Why VMnet1 (Host-Only)?** The lab runs on an isolated internal network so neither VM touches the internet or the home network. All AD traffic, DNS queries, and domain authentication stay inside the lab.
 
@@ -66,9 +66,9 @@ scripts/    PowerShell scripts used in the lab
 | 01-network-design.md | Complete | Subnet plan, IP assignments, DHCP scope, DNS design |
 | 02-server-build.md | Complete | DC01 install, rename, static IP, AD DS role, domain promotion |
 | 03-client-join.md | Complete | CLIENT01 install, subnet fix, domain join, verification |
-| 04-ad-structure.md | Not started | OUs, users, groups, shared folder, GPOs |
+| 04-ad-structure.md | Complete | OUs, users, groups, shared folder, GPOs |
 
-## Planned Tickets
+## Tickets
 
 Ten simulated tickets, each worked for real in the lab and documented with troubleshooting steps, root cause, resolution, and verification:
 
@@ -86,6 +86,10 @@ Ten simulated tickets, each worked for real in the lab and documented with troub
 ## What This Lab Is and Is Not
 
 This is a personal homelab built with free evaluation software and entirely fictional data. It is not production experience or professional employment. It exists to prove, with reproducible documentation, that I can already perform and document the core tasks of a Tier 1 support role.
+
+## Build and attribution
+
+The documentation, scripts, and ticket write-ups here were produced with AI assistance (Hermes, by Nous Research). Every command, output, and configuration shown was run and verified on the lab VMs; the lab design and the decisions behind it are mine. The AI covered drafting, troubleshooting, and documentation, and the lab itself is real and reproducible.
 
 ## Privacy
 
