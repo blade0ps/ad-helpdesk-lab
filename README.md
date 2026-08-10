@@ -17,9 +17,9 @@ A two-VM Windows domain homelab built and documented to demonstrate the core dai
 
 ```text
 Host Machine: VMware Workstation (hypervisor)
-└── Virtual Network: VMnet1 (Host-Only) — 10.0.10.0/24
+└── Virtual Network: VMnet1 (Host-Only): 10.0.10.0/24
     │
-    ├── DC01 — Windows Server 2022 Standard Evaluation
+    ├── DC01: Windows Server 2022 Standard Evaluation
     │     Static IP : 10.0.10.10
     │     Subnet    : 255.255.255.0
     │     DNS       : 127.0.0.1 (self)
@@ -29,7 +29,7 @@ Host Machine: VMware Workstation (hypervisor)
     │     Domain    : corp.lablocal (new forest root)
     │     Hostname  : DC01
     │
-    └── CLIENT01 — Windows 11 Enterprise Evaluation
+    └── CLIENT01: Windows 11 Enterprise Evaluation
           Static IP : 10.0.10.11
           Subnet    : 255.255.255.0
           DNS       : 10.0.10.10 (DC01)
