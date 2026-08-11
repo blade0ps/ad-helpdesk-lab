@@ -207,8 +207,6 @@ GPO-MappedDrives                  e06e217d-a9ff-4f66-b3a5-d5aab4cc5d8a   AllSett
 
 The GPO report for each custom GPO confirms the link target (corp.lablocal for the banner, the Staff OU for the drive map), both enabled. The banner itself is confirmed on the CLIENT01 logon screen; it was seen live during the TICKET-009 remote session.
 
-![GPO logon banner applied](<images/GPO Logon Banner Applied.png>)
-
 ![GPMC linked GPOs](<images/GPMC Linked GPOs.png>)
 
 ## What This Structure Feeds
